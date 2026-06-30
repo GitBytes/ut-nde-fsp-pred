@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> This repository has been archived and is no longer maintained.
+> The code is provided for historical reference and may contain unpatched or unknown vulnerabilities.
+> It should not be used in production systems.
+
 ### ML UT NDE prediction for FSP metal
 
 This is a repository supporting the paper '*ML-Statistical Ultrasonic Non-Destructive Prediction for Friction Stir Processed Metal*'
